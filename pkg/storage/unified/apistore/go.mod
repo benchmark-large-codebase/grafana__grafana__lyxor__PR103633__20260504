@@ -426,7 +426,7 @@ require (
 	sigs.k8s.io/randfill v1.0.0 // indirect
 	sigs.k8s.io/structured-merge-diff/v4 v4.6.0 // indirect
 	sigs.k8s.io/yaml v1.4.0 // indirect
-	xorm.io/builder v0.3.6 // indirect
+	xorm.io/builder v0.3.13 // indirect
 	xorm.io/core v0.7.3 // indirect
 	xorm.io/xorm v0.8.2 // indirect
 )
