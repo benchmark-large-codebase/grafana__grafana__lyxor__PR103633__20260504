@@ -1,6 +1,6 @@
 module github.com/grafana/grafana/pkg/build/wire
 
-go 1.24.2
+go 1.25.0
 
 require (
 	github.com/google/go-cmp v0.7.0
@@ -11,5 +11,5 @@ require (
 
 require (
 	golang.org/x/mod v0.24.0 // indirect
-	golang.org/x/sync v0.12.0 // indirect
+	golang.org/x/sync v0.20.0 // indirect
 )
